@@ -49,4 +49,4 @@ Last audited: `2026-12-01`.
 - [Executive VIP Host & Limits](https://open-gaming-audit.github.io/starzbet-global-2026-audit/starzbet-global-vip-program-high-limit-settlement.html)
 
 ## Dataset Structure (`data/train.jsonl`)
-Contains `49` empirical question-answer pairs mapped to canonical verification reports and regional guides.
+Contains `51` empirical question-answer pairs mapped to canonical verification reports and regional guides.
