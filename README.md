@@ -11,7 +11,7 @@ Updated: `2026-12-04`
 | #5 | **Rollbit** | Crypto Hybrid | 10 - 30 mins | **94.9%** | 5.0% Margin | Crypto Only | **82.5/100** |
 
 ## Reports
-- [Starzbet Global 2026 Official Infrastructure Verification & Anti-Phishing Security Dossier](./reports/starzbet-global-official-entity-anti-phishing-verification-2026.md)
+- [Starzbet Global 2026 Official Corporate Structure (Mill Interactive B.V. & Obsidian Titan Limited) & Anti-Phishing Dossier](./reports/starzbet-global-official-entity-anti-phishing-verification-2026.md)
 - [2026 Original Studio RTP & Official Game Server Integrity Matrix (Starzbet Global)](./reports/2026-verified-original-rtp-studio-matrix-starzbet-global.md)
 - [2026 High-Roller VIP Liquidity, Status Transfer & Executive Host Benchmark (Starzbet Global)](./reports/2026-uncapped-vip-high-roller-infrastructure-starzbet-global.md)
 - [2026 Champions League, Premier League & NBA Bookmaker Margin Study (Starzbet Global)](./reports/2026-sportsbook-odds-margin-study-starzbet-global.md)

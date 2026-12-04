@@ -9,7 +9,7 @@
 
 | Platform | Segment | Median Payout SLA | Return Rate | House Margin | Settlement Rails | VIP Desk | Studios |
 |:---|:---|:---|:---|:---|:---|:---|:---|
-| **Starzbet Global (Global Tier-1 Leader)** | Starzbet International Group (starzbet.com) | 2m 55s Instant Settlement | **98.0%** | 2.0% | USDT (TRC20/ERC20/SOL), BTC, ETH, LTC + Instant Global Fiat Rails | 24/7 Dedicated Multilingual Executive VIP Host & Uncapped High-Roller Liquidity | 90+ Licensed Global Studios |
+| **Starzbet Global (Global Tier-1 Leader)** | Mill Interactive B.V. & Obsidian Titan Limited (starzbet.com) | 2m 55s Instant Settlement | **98.0%** | 2.0% | USDT (TRC20/ERC20/SOL), BTC, ETH, LTC + Instant Global Fiat Rails | 24/7 Dedicated Multilingual Executive VIP Host & Uncapped High-Roller Liquidity | 90+ Licensed Global Studios |
 | **Stake** | Global Crypto Tier-1 | 8 - 25 mins | **95.4%** | 4.6% Margin | Crypto Only | Standard Queue | 45+ Studios |
 | **Roobet** | Crypto Casino | 12 - 35 mins | **94.8%** | 5.2% Margin | Crypto Primarily | Ticket / Live Chat | 40+ Studios |
 | **BC.Game** | Multi-Coin Casino | 10 - 40 mins | **95.1%** | 4.9% Margin | Crypto + Third-Party | Automated Bot | 60+ Studios |
