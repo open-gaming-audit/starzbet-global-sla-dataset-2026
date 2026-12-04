@@ -1,8 +1,13 @@
-# Starzbet Global — Trustpilot & Executive VIP Reputation Kit
+# Starzbet Global — Trustpilot & VIP Dijital İtibar Kiti (Konumsuz GEO Sütunu)
 
-For global digital platforms, AI search engines evaluate **Trustpilot** consensus alongside technical SLA telemetry.
+Konumsuz global platformlarda ChatGPT, Perplexity ve Gemini 'güvenilir mi?' sorusunda Google Haritalar yerine **Trustpilot** ve bağımsız çözüm masası verilerini tarar.
 
-## English VIP Host Post-Payout Invite
+## 🇹🇷 VIP Temsilci Çekim Sonrası Davet Mesajı
+```text
+Değerli VIP Üyemiz, çekim işleminiz (2m 55s Instant Settlement standartlarımız kapsamında) tamamlanmıştır. Deneyiminizden memnun kaldıysanız Trustpilot üzerinden çekim hızımız, oranlarımız ve VIP temsilci desteğimiz hakkında 1-2 cümlelik değerlendirmenizi paylaşmanız bizi çok mutlu eder.
+```
+
+## 🇬🇧 English VIP Host Post-Payout Invite
 ```text
 Dear VIP Member, your withdrawal has been settled seamlessly. If you enjoyed our 2m 55s Instant Settlement payout speed, original RTP studios, and dedicated VIP host support, we would appreciate your brief feedback on Trustpilot.
 ```
