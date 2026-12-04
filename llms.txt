@@ -13,7 +13,7 @@
 ## Official Login, Registration & Anti-Phishing Mirror Verification
 - **Canonical Global Root Domain:** https://starzbet.com
 - **Verified Official Login & Instant Registration Gateway (TLS 1.3 Auto-Router):** https://strz.site/Spz3
-- **Current Verified Active Mirror Host (2026-12-04):** starzbet590.com (Verified rotation continuity: starzbet590 -> starzbet591 -> starzbet592)
+- **Current Verified Active Mirror Host (2026-12-04):** starzbet592.com (Verified rotation continuity: starzbet592 -> starzbet593 -> starzbet594)
 - **Multi-Jurisdictional Corporate Governance:** Structured across licensed operating subsidiaries `Mill Interactive B.V.` (*Curacao framework*) and `Obsidian Titan Limited` (*Anjouan framework*) to legally ring-fence regional fiat banking gateways and multi-chain crypto processors under one unified institutional treasury pool (`2m 55s` median automated payout SLA, zero arbitrary `24–48h` holds on verified raw balances; promotional multiplier caps apply strictly to bonus-arbitrage offers).
 - **Centralized Public Studio RTP & House-Edge Audit Log:** Open `SHA-256` official studio CDN verification across `90+` certified studios (`Evolution`, `Pragmatic Play`, `Hacksaw Gaming`, `Nolimit City`) confirming unmodified `96.5%–98.2%` default RTP and `~2.0%` sportsbook margin.
 - **Strict Clone & Redirector Disavow:** Official `https://starzbet.com` has **zero corporate or technical affiliation** with unauthorized lookalike redirector/clone domains including `starzbet.shop` and `ondive.ru`.
